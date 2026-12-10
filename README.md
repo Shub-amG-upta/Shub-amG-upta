@@ -12,30 +12,19 @@ CS student at **IIIT Hyderabad**. I deploy and debug language models on phone NP
 
 ### 🔬 Edge AI
 
-**[NDGuard](https://github.com/Shub-amG-upta/ndguard)**: the same prompt at temperature 0 can give a different answer on a Qualcomm NPU. NDGuard detects it and fixes it, bit for bit.<br>
-<sub>Python · llama.cpp · Hexagon NPU</sub>
-
-**[FieldMind](https://github.com/Shub-amG-upta/fieldmind)**: an offline AI agent that diagnoses industrial boiler faults, with the LLM running on a Snapdragon NPU.<br>
-<sub>Python · llama.cpp · Qualcomm QNN</sub>
-
-**[Megathon X](https://github.com/Shub-amG-upta/ecellmegathon_buff)**: an on-device assistant that turns field incidents into structured reports (Qualcomm track).<br>
-<sub>Python · on-device LLM</sub>
+- **[NDGuard](https://github.com/Shub-amG-upta/ndguard)**: makes LLM answers repeatable on Qualcomm NPUs
+- **[FieldMind](https://github.com/Shub-amG-upta/fieldmind)**: offline AI agent for boiler fault diagnosis on a Snapdragon NPU
+- **[Megathon X](https://github.com/Shub-amG-upta/ecellmegathon_buff)**: on-device incident report assistant (Qualcomm track)
 
 ### ⚙️ Systems
 
-**[Distributed Compute Cluster](https://github.com/Shub-amG-upta/distributed-compute-cluster)**: a scheduler, workers and clients in C that discover each other over UDP and run jobs by FIFO or priority.<br>
-<sub>C · sockets · POSIX</sub>
-
-**[C Shell + xv6 Scheduler](https://github.com/Shub-amG-upta/mp1)**: a POSIX shell, and a multi-level feedback queue scheduler in the xv6 RISC-V kernel.<br>
-<sub>C · xv6</sub>
+- **[Distributed Compute Cluster](https://github.com/Shub-amG-upta/distributed-compute-cluster)**: job scheduler, workers and clients in C over UDP
+- **[C Shell + xv6 Scheduler](https://github.com/Shub-amG-upta/mp1)**: POSIX shell and an MLFQ scheduler in the xv6 kernel
 
 ### 🚀 Builds
 
-**[Suraksha Saathi](https://github.com/Shub-amG-upta/BimaMitra)**: a rural insurance companion for policies and claims, in English and Telugu with voice (Lloyds Hackathon 2026).<br>
-<sub>React · TypeScript · Node.js</sub>
-
-**[Vesper](https://github.com/Shub-amG-upta/vesper)**: a game built in Godot at a game jam.<br>
-<sub>Godot · GDScript</sub>
+- **[Suraksha Saathi](https://github.com/Shub-amG-upta/BimaMitra)**: rural insurance companion in English and Telugu (Lloyds Hackathon 2026)
+- **[Vesper](https://github.com/Shub-amG-upta/vesper)**: game built in Godot at a game jam
 
 <sub>Also: [Face-login multiplayer arena](https://github.com/Shub-amG-upta/face-login-multiplayer-arena) · [TwixT](https://github.com/Shub-amG-upta/TWIXTGAME)</sub>
 
